@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Large data files (corpus, datasets, financial docs)
+domain_corpus/
+financial_docs/
+financial_docs.zip
+*.parquet
+*.jsonl
+*.zip
+*.bak
+*.bak.*
+
+# Reports/CSVs
+*.csv
+split_manifest.json
+
+# PDFs (data and extra docs — keep only the question PDF)
+student_setup_guide_kubeflow_v1*.pdf
+Enterprise_Variants_All_Assignments.pdf
+*.docx
+
+# Duplicate notebooks
+*\ (2).ipynb
+*.SOURCE-EMPTY*
